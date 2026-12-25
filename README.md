@@ -10,6 +10,10 @@
 | :---: | :---: | :---: | :---: |
 | ![首页](docs/screenshots/home.jpg) | ![我喜欢的音乐](docs/screenshots/liked.jpg) | ![播放页](docs/screenshots/now-playing.jpg) | ![歌词页](docs/screenshots/lyrics.jpg) |
 
+## 下载
+
+到 [Releases](https://github.com/myloveisxiao/music-cloud/releases/latest) 下载最新版 APK 安装即可。播放需要你自己的网易云账号与相应会员。
+
 ## 为什么只有网易云
 
 因为我只有网易云的会员，只想做这个。QQ 音乐、酷狗暂时不会加，这不是待办事项，是这个项目的定位。
