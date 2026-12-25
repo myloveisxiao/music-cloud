@@ -1,0 +1,6 @@
+-keep class androidx.media3.** { *; }
+-dontwarn androidx.media3.**
+-keep class com.emerald.music.** { *; }
+-keepclassmembers class * implements io.flutter.plugin.common.MethodChannel$MethodCallHandler { *; }
+-keep class io.flutter.** { *; }
+-dontwarn io.flutter.**

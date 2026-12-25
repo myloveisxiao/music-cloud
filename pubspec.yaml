@@ -1,0 +1,41 @@
+name: music
+description: "Music — 本地音乐播放器：Flutter 界面 + Android Media3/ExoPlayer 硬解，联网歌词与专辑封面。"
+publish_to: 'none'
+version: 0.4.0+14
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5
+  http: ^1.6.0
+  shared_preferences: ^2.5.6
+  flutter_secure_storage: ^9.2.2
+  encrypt: ^5.0.3
+  crypto: ^3.0.3
+  convert: ^3.1.1
+  cached_network_image: ^4.0.7
+  palette_generator: ^0.3.3+7
+  qr_flutter: ^4.1.0
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: PoppinsShare
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+    - family: ZaiHuShare
+      fonts:
+        - asset: assets/fonts/ZaiHuTi-Regular.ttf
+    - family: KaiShare
+      fonts:
+        - asset: assets/fonts/SimKai-Regular.ttf

@@ -1,0 +1,6 @@
+# 复制为 android/key.properties 后填入真实值。此文件不含密钥，可随源码分发。
+# 密钥文件放在工程外，用绝对路径引用（Windows 用正斜杠）。
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=noveli
+storeFile=/path/to/your-release.jks
